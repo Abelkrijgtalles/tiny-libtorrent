@@ -53,7 +53,7 @@ void _check_init()
 {
     if (g_curr_co == NULL)
     {
-        g_curr_co = co_new(NULL, 0, NULL, 0);
+        g_curr_co = co_new(NULL, 0);
         g_curr_co->status = CO_STATUS_RUNNING;
     }
 }
